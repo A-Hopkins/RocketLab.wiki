@@ -1,7 +1,6 @@
 A place to write down various ideas and flesh out the rocket. All ideas are up in the air (ha!).
 
-
-# Physical Design
+# Hardware
 ## Features
 * Solid Rocket Motor
 * Stages
@@ -13,7 +12,12 @@ A place to write down various ideas and flesh out the rocket. All ideas are up i
   * RC car with net
 * Sensors
   * Altimeter
-  * 
+* Flight computer
+  * Microcontroller (something small and very cheap)
 
-# Code Design
+# Software
 ## Features
+* Flight s/w can be dropped into sim or onto hardware with little to no configuration changes
+
+# Notes
+* Need to make goals clear and concrete. I think defining the goal flight profile will help us come up with requirements/a design.
