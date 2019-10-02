@@ -7,9 +7,10 @@ A place to write down various ideas and flesh out the rocket.
 * TVC
 * Actuator controlled fins
 * Recovery method
-** TVC Landings
+  ** TVC Landings
 * Sensors
-** 
+  ** Altimeter
+  ** 
 
 # Code Design
 ## Features
