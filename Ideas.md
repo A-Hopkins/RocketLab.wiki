@@ -12,17 +12,22 @@ A place to write down various ideas and flesh out the rocket. All ideas are up i
   * RC car with net
 * Sensors
   * Altimeter
+  * GPS
+  * 
 * Flight computer
   * Microcontroller (something small and very cheap)
+    * Ardiuno of some flavor perhaps?
 
 # Software
 ## Features
 * Flight s/w can be dropped into sim or onto hardware with little to no configuration changes
+* Hard Real Time events scheduling
 
 # Flight Profile
 ## Options
 * Single stage, parachute recovery
 * Two-stage, parachute recovery
+  * IF Parachute recovery, could look into catching the parachutes then
 * ...
 
 
@@ -34,3 +39,5 @@ A place to write down various ideas and flesh out the rocket. All ideas are up i
 * Maximize altitude over wet mass ratio
 * Launching and hard-landing on a target
 * Reuseability (Easy to swap/refill/etc and launch again)
+  * This is a must for easy testing. Ideally, as easy as swapping the motor in a "Plug n' Play" way (for a solid motor)
+* Multistage, 1 for up-go, 1 for landing?
