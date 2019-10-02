@@ -8,6 +8,8 @@ A place to write down various ideas and flesh out the rocket.
 * Actuator controlled fins
 * Recovery method
   * TVC Landings
+  * Parachutes
+  * RC car with net
 * Sensors
   * Altimeter
   * 
